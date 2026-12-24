@@ -31,7 +31,7 @@ body.js-motion .chapters:not(.in):before{transform:scaleX(0)}
 #edtech>.wrap>.section-title{font-size:clamp(20px,2.2vw,28px);line-height:1.35;letter-spacing:0;color:#0064cf;margin:0 0 28px}
 /* compact layout */
 main .section{padding-top:72px;padding-bottom:72px}
-.an-dock,.birds{display:none!important}
+.birds{display:none!important}
 .videos .section-top .copy{display:none}
 .shot-grid .shot-links{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:flex-start}
 .event-grid figure{grid-column:span 4}.event-grid img{height:320px}
