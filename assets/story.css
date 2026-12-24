@@ -150,3 +150,8 @@ main .section{padding-top:72px;padding-bottom:72px}
 #experience .co-onpoint{height:30px;padding-left:10px}
 #experience .co-logo{width:fit-content;margin:16px 0 0}
 #experience .co-tma{padding:0;background:none;height:88px;border-radius:12px}
+#experience .job,#experience .earlier>article{border:2px solid #9cc4ec;border-radius:12px;background:transparent}
+#experience .job{margin-top:20px;padding:30px 38px}
+#experience .earlier{gap:20px;margin-top:20px;border:0}
+#experience .earlier>article{margin:0;padding:26px 28px}
+@media(max-width:620px){#experience .job,#experience .earlier>article{padding:22px 18px}}
