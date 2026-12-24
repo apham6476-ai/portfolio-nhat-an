@@ -72,3 +72,4 @@ main .section{padding-top:72px;padding-bottom:72px}
 .earlier .button{margin:0 8px 8px 0}
 .gallery .gallery-layout{grid-template-columns:repeat(3,1fr)}
 @media(max-width:760px){.job-thumbs{grid-template-columns:repeat(3,1fr)}.gallery .gallery-layout{grid-template-columns:repeat(2,1fr)}}
+.job-lead .evidence-strip img:first-child{object-position:left center}
