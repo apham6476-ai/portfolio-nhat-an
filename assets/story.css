@@ -29,3 +29,46 @@ body.js-motion .chapters:not(.in):before{transform:scaleX(0)}
 /* TMA EdTech heading: the label leads, the title is secondary */
 #edtech>.wrap>.kicker{font-size:clamp(32px,4.6vw,56px);line-height:1.15;letter-spacing:-.02em;color:#102d4b;font-weight:800;margin:0 0 10px}
 #edtech>.wrap>.section-title{font-size:clamp(20px,2.2vw,28px);line-height:1.35;letter-spacing:0;color:#0064cf;margin:0 0 28px}
+/* compact layout */
+main .section{padding-top:72px;padding-bottom:72px}
+.an-dock,.birds{display:none!important}
+.videos .section-top .copy{display:none}
+.shot-grid .shot-links{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;justify-content:flex-start}
+.event-grid figure{grid-column:span 4}.event-grid img{height:320px}
+.project-layout{display:block}.project-copy{max-width:760px}
+.seo-story{display:block}
+.posts-more{margin-top:20px}.posts-more summary{cursor:pointer;color:#0064cf;font-weight:700;margin-bottom:16px}
+.videos .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.videos .section-top{grid-column:1/-1;margin:0}
+.videos .video-grid{display:contents}
+.videos .new-video,.videos .video-feature{display:block;margin:0;padding:0;border:0}
+.videos .video-shell video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000}
+.videos h3{font-size:18px;margin:10px 0 0}.videos article p:not(.video-error),.videos .video-feature p:not(.video-error),.videos .video-number,.videos .video-link{display:none}
+@media(max-width:900px){.videos .wrap{grid-template-columns:1fr}.event-grid figure{grid-column:span 12}.event-grid img{height:260px}}
+/* one merged project section */
+#edtech .part-title{font-size:24px;line-height:1.3;margin:0 0 18px;color:#102d4b}
+#edtech .kps-part{margin-top:48px;padding-top:40px;border-top:1px solid #c8dceb}
+#edtech .part-lead{margin:-6px 0 14px;font-size:17px;line-height:1.7;color:#3d607e}
+#edtech .part-links{display:flex;flex-wrap:wrap;gap:12px 28px}
+#edtech .part-links .link{margin:0}
+#edtech .kps-show{margin-top:24px}
+#edtech .seo-posts{margin-top:24px}
+#edtech .part-links .link{background:none;border:0;border-bottom:1px solid currentColor;border-radius:0;padding:0 0 3px;font:600 16px/1.4 inherit;font-family:inherit;color:#0468c9;cursor:pointer}
+/* TMA entry mirrors the CV */
+.job-lead .cv-list li{margin-bottom:8px;line-height:1.65}
+.job-lead .cv-list b{font-weight:700;color:#fff}
+.job .cv-list,.earlier .cv-list{margin:10px 0 18px;padding-left:20px;line-height:1.7}
+.job .cv-list li,.earlier .cv-list li{margin-bottom:6px}
+/* work visuals sit with the job they belong to */
+.job-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 18px}
+.job-thumbs button{padding:0;border:1px solid #c8dceb;border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in;aspect-ratio:3/4}
+.job-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery .gallery-layout{display:grid;grid-template-columns:repeat(4,1fr);grid-template-areas:none;grid-auto-flow:row;gap:20px}
+.gallery .gallery-layout .visual{grid-area:auto;grid-column:auto;grid-row:auto}
+.gallery .gallery-layout .visual .picture{height:260px;min-height:0}
+.gallery .gallery-layout .visual img{width:100%;height:100%;object-fit:contain}
+@media(max-width:760px){.gallery .gallery-layout{grid-template-columns:repeat(2,1fr)}.gallery .gallery-layout .visual .picture{height:200px}}
+.job-thumbs{grid-template-columns:repeat(5,1fr)}
+.earlier .button{margin:0 8px 8px 0}
+.gallery .gallery-layout{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.job-thumbs{grid-template-columns:repeat(3,1fr)}.gallery .gallery-layout{grid-template-columns:repeat(2,1fr)}}
