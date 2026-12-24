@@ -73,3 +73,54 @@ main .section{padding-top:72px;padding-bottom:72px}
 .gallery .gallery-layout{grid-template-columns:repeat(3,1fr)}
 @media(max-width:760px){.job-thumbs{grid-template-columns:repeat(3,1fr)}.gallery .gallery-layout{grid-template-columns:repeat(2,1fr)}}
 .job-lead .evidence-strip img:first-child{object-position:left center}
+.job-lead .evidence-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.job-lead .evidence-strip img{width:100%;min-width:0;height:100%;object-fit:cover}.job-lead .evidence-strip img:last-child{object-position:center top}
+.job-lead .evidence-strip{grid-template-rows:minmax(0,1fr);overflow:hidden}.job-lead .evidence-strip img{min-height:0}
+/* two projects side by side */
+@media(min-width:960px){
+ #edtech .two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+ #edtech .two-col>*{min-width:0}
+ #edtech .kps-part{margin:0;padding:0 0 0 48px;border-top:0;border-left:1px solid #c8dceb}
+ #edtech .two-col .ed-grid{grid-template-columns:1fr;gap:12px}
+ #edtech .two-col .ed-grid article{padding:16px 20px}
+ #edtech .two-col .shot-grid{grid-template-columns:repeat(2,1fr)}
+ #edtech .two-col .shot-links{grid-column:1/-1}
+ #edtech .two-col .ed-shots h3{font-size:20px}
+ #edtech .two-col .kps-rail>*{flex:0 0 86%}
+ #edtech .two-col .kps-actions{flex-wrap:wrap}
+}
+/* balance the KPS column: a 2x2 grid to mirror the EdTech one */
+@media(min-width:960px){
+ #edtech .two-col .kps-rail{display:grid;grid-template-columns:1fr 1fr;gap:18px;overflow:visible;padding-left:0;padding-right:0;mask-image:none;-webkit-mask-image:none}
+ #edtech .two-col .kps-rail>*{width:auto;height:auto;min-width:0;aspect-ratio:1/1;flex:none}
+ #edtech .two-col .kps-rail>*:nth-child(n+5){display:none}
+ #edtech .two-col .kps-rail img{width:100%;height:100%;object-fit:cover}
+ #edtech .two-col .kps-more,#edtech .two-col .kps-hint,#edtech .two-col .kps-wrap::before,#edtech .two-col .kps-wrap::after{display:none}
+}
+@media(min-width:960px){#edtech .two-col .kps-rail img{object-fit:contain;background:#eaf4fd}}
+/* mirrored columns: title, one line, 2x2 grid, two buttons */
+@media(min-width:960px){
+ #edtech .two-col .part-lead{margin:0 0 20px;min-height:3.4em}
+ #edtech .two-col .ed-shots{margin:0;padding:0}
+ #edtech .two-col .shot-grid{gap:20px;margin:0}
+ #edtech .two-col .shot-grid figure{margin:0}
+ #edtech .two-col .shot-grid figcaption{display:none}
+ #edtech .two-col .shot-grid figure button{display:block;width:100%;aspect-ratio:1/1;padding:0;overflow:hidden}
+ #edtech .two-col .shot-grid figure img{width:100%;height:100%;object-fit:contain;background:#eaf4fd}
+ #edtech .two-col .kps-show{display:flex;flex-direction:column;margin:0}
+ #edtech .two-col .kps-head{order:2;margin:20px 0 0;justify-content:flex-start}
+ #edtech .two-col .kps-wrap{order:1;margin:0;padding:0}
+ #edtech .two-col .kps-rail{gap:20px;margin:0;padding:0}
+ #edtech .two-col .shot-links{margin:0;display:flex;gap:12px;flex-wrap:wrap}
+ #edtech .two-col .part-links{margin-top:22px}
+}
+@media(min-width:960px){
+ #edtech .two-col{gap:0}
+ #edtech .two-col .ed-part{padding-right:32px}
+ #edtech .two-col .kps-part{padding-left:32px}
+}
+#edtech .do-list{padding-left:20px;margin:0 0 20px;font-size:16px;line-height:1.65;color:#3d607e}
+#edtech .do-list li{margin-bottom:6px}
+#edtech .do-list b{color:#102d4b}
+@media(min-width:960px){#edtech .two-col .do-list{min-height:11.4em}}
+#edtech .part-goal{margin:-4px 0 14px;font-size:17px;line-height:1.55;font-weight:700;color:#0064cf}
+@media(min-width:960px){#edtech .two-col .part-goal{min-height:3.1em}}
