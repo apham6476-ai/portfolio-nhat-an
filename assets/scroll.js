@@ -9,7 +9,8 @@ const G=[
 ['#experience .co-logo, #ai .ai-logos li, #experience .job-thumbs button','pop'],
 ['#experience .evidence-strip, #edtech .part-goal, #edtech .shot-links a, #edtech .part-links a','up'],
 ['#ai .kicker, #ai h2, #ai .ai-intro, #ai .ai-grid article, #ai .ai-quote','up'],
-['#edtech .kicker, #events .kicker, #videos h2, .profile li, .profile-layout strong','up']
+['#edtech .kicker, #events .kicker, #videos h2, .profile li, .profile-layout strong','up'],
+['#reels .kicker, #reels h2, #reels .reels-intro, #reels figure','up']
 ];
 const K={left:{opacity:0,transform:'translateX(-36px)'},up:{opacity:0,transform:'translateY(40px)'},pop:{opacity:0,transform:'scale(.6)'}};
 const io=new IntersectionObserver(es=>{let n=0;es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
